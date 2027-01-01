@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>엘림 청년부</title>
+<meta name="description" content="고성교회 엘림 청년부 일정과 공지">
+<meta property="og:title" content="엘림 청년부">
+<meta property="og:description" content="청년부 일정과 공지를 확인하세요.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style id="css">
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1f2a);--card:light-dark(#fff,#122c38);--soft:light-dark(#e4f4f1,#10303a);--ink:light-dark(#12393a,#eef8f5);--mute:light-dark(#4f6e6d,#a5c4c3);--line:light-dark(#dcebe8,#3a6170);--blue:light-dark(#0d6663,#8fded0);--on:light-dark(#fff,#0b2a2c);--red:light-dark(#cc4229,#ff9f88);--deep:light-dark(#0f4f4e,#0d3d42);
+--worship:light-dark(#2b63b8,#9dc2ff);--meet:light-dark(#0d7a6c,#74dcc6);--event:light-dark(#cc4229,#ff9f88);--serve:light-dark(#8a5a00,#f3c76a);
+--k1:light-dark(#9fdce0,#0a1c33);--k2:light-dark(#fdeed9,#274a63);--k3:light-dark(#ffc7a6,#7b5f78);--orb:light-dark(#fff8e4,#fdf3d0);--d1:light-dark(#f2a98c,#4d4a68);--d2:light-dark(#f7c48b,#37435c);--d3:light-dark(#eaa964,#26394c);--w1:light-dark(#5cc4c4,#2a6f80);--w2:light-dark(#17807f,#0f3b4c);--p1:light-dark(#0e5a4d,#07231f);--p2:light-dark(#2c8a68,#0f3f38);--p3:light-dark(#7fb795,#2c5560);--t1:light-dark(#8a5236,#1d1a22);--t2:light-dark(#b97a4f,#39323c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2{font-family:"Gowun Batang","Apple SD Gothic Neo",serif;font-weight:700;line-height:1.2;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(42px,6.5vw,52px)}h2{font-size:27px}h3{font-size:17px;font-weight:600;line-height:1.45;margin:0}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+header{position:relative;overflow:hidden;height:clamp(470px,38vw,640px);background:var(--k2)}
+header>svg{position:absolute;inset:0;width:100%;height:100%}
+header .wrap{position:relative}
+.hi{padding-top:clamp(36px,6vw,84px);display:grid;gap:14px;justify-items:start}
+.hi p{max-width:25em;font-size:17px;white-space:pre-line}
+header button,header .btn{background:color-mix(in srgb,var(--card) 82%,transparent);border-color:transparent}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sp{justify-content:space-between}
+button,.btn{font:600 15px/1.2 "IBM Plex Sans KR",sans-serif;min-height:44px;padding:10px 18px;border:1.5px solid var(--line);border-radius:99px;background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{border-color:currentColor}
+.go{background:var(--blue);border-color:var(--blue);color:var(--on)}
+.del{color:var(--red);border-color:var(--red)}
+.ic{width:44px;padding:0;font-size:20px}
+button:disabled{opacity:.5}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+main{position:relative;margin-top:-76px!important;padding-bottom:64px}
+.cols{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.cols>section{background:var(--card);border-radius:28px;padding:clamp(16px,2.6vw,30px);box-shadow:0 18px 50px -18px #0a3a3a59}
+.cols>section:last-child{--bg:var(--deep);--ink:#fff;--mute:#c4e3df;--line:#ffffff33;--blue:#ffd3a3;--on:#17403f;--red:#ffb9a6;--worship:#b9d5ff;--meet:#8fe6d3;--event:#ffb9a6;--serve:#ffdc94;background:var(--deep);color:var(--ink)}
+.sample{background:var(--card);border-radius:20px;padding:12px 18px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:14px}
+.grid b{font-size:14px;font-weight:600;color:var(--mute);text-align:center;padding:6px 0}.grid b.sun{color:var(--red)}
+.day{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:3px;min-height:84px;padding:6px;border:0;border-radius:14px;font-weight:400;text-align:left}
+button.day:hover{background:var(--soft)}.day.on{background:var(--soft);box-shadow:inset 0 0 0 2px var(--blue)}
+.day i{font:500 15px/28px "IBM Plex Sans KR",sans-serif;width:28px;text-align:center;border-radius:50%}
+.sun{color:var(--red)}.today i{background:var(--red);color:var(--on);font-weight:600}
+.chip{font-size:13px;font-weight:500;line-height:1.4;padding:2px 7px;border-radius:7px;background:color-mix(in srgb,var(--c) 15%,var(--card));color:var(--c);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.worship{--c:var(--worship)}.meet{--c:var(--meet)}.event{--c:var(--event)}.serve{--c:var(--serve)}
+ul{list-style:none;margin:14px 0;padding:0}
+.ev{display:grid;grid-template-columns:58px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.dt{text-align:center;font-size:14px;line-height:1.35}.dt strong{display:block;font:700 30px/1.15 "Gowun Batang",serif}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--c)}
+.tb{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.tb .ev{border:0;border-radius:22px;background:color-mix(in srgb,var(--c) 11%,var(--card));padding:18px 18px 20px 14px;grid-template-columns:64px minmax(0,1fr);gap:10px}
+.tb .dt{color:var(--c)}.tb .dt strong{font-size:27px}
+.mu{color:var(--mute);font-size:15px}.pre{white-space:pre-line}
+.ev button,.nt button{margin-top:10px}
+.news{background:var(--soft);padding-block:52px 60px}
+.ns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.nt{background:var(--card);border-radius:22px;padding:22px}
+footer button{color:inherit;border-color:#ffffff66}footer{background:var(--deep);color:#fff;padding-block:36px 44px}footer h3{font:700 22px/1.3 "Gowun Batang",serif;margin-bottom:6px}
+#bar{position:sticky;bottom:0;background:light-dark(#12393a,#eef8f5);color:light-dark(#fff,#12393a);padding-block:10px;z-index:2}
+#bar button{border-color:currentColor;color:inherit}#bar .go{background:light-dark(#ffd3a3,#0d6663);border-color:transparent;color:light-dark(#17403f,#fff)}
+#msg{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);width:max-content;max-width:90vw;background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:99px;z-index:9}
+dialog{width:min(560px,calc(100vw - 24px));max-height:92dvh;overflow:auto;border:0;border-radius:28px;padding:26px;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#062326b0}
+form{display:grid;gap:14px;margin-top:16px}
+label{display:grid;gap:4px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px/1.4 "IBM Plex Sans KR",sans-serif;width:100%;min-height:44px;padding:9px 13px;border:1.5px solid var(--mute);border-radius:12px;background:var(--card);color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ck{display:flex;align-items:center;gap:10px}.ck input{width:22px;min-height:22px;accent-color:var(--blue)}
+@media(max-width:900px){header{height:540px;background:var(--k1)}header>svg{top:auto;height:300px;overflow:visible}}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.day{min-height:56px;align-items:center;padding:4px 0}.dots{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}.chip{width:8px;height:8px;padding:0;border-radius:50%;font-size:0;background:var(--c)}}
+@media(min-width:641px){.dots{display:contents}}
+</style></head><body><div id="app"><p style="padding:40px 20px">불러오는 중…</p></div>
+<script id="js">
+{
+const $=i=>document.getElementById(i),app=$('app');
+let base;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const CAT={worship:'예배',meet:'모임',event:'행사',serve:'봉사'},WD='일월화수목금토',KEY='youth-draft';
+const cat=c=>CAT[c]?c:'meet';
+const ds=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const add=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return ds(d)};
+const md=s=>{const d=pd(s);return `${d.getMonth()+1}월 ${d.getDate()}일(${WD[d.getDay()]})`};
+const tm=t=>{if(!t)return'';const[h,m]=t.split(':').map(Number);return(h<12?'오전 ':'오후 ')+(h%12||12)+':'+String(m).padStart(2,'0')};
+const when=e=>[e.end&&e.end>e.date&&!e.weekly?md(e.date)+' ~ '+md(e.end):'',e.time?tm(e.time)+(e.time2?' ~ '+tm(e.time2):''):''].filter(Boolean).join(', ');
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+let ops=[],S,edit=false,sel='',more=false,art=null,busy=false,open=null;
+let mon=ds(new Date()).slice(0,8)+'01';
+// 올리지 않은 변경은 항목별로 보관해, 다른 사람이 먼저 올려도 그 위에 다시 적용한다.
+const keep=saveId=>{try{ops.length?localStorage.setItem(KEY,JSON.stringify({ops,saveId})):localStorage.removeItem(KEY)}catch{}};
+const restore=()=>{try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d&&d.saveId===base.save)localStorage.removeItem(KEY);else if(d?.ops?.length)ops=d.ops}catch{}};
+const build=()=>{S=JSON.parse(JSON.stringify(base));for(const o of ops){
+ if(o.k==='site')Object.assign(S.site,o.v);
+ else if(o.k==='clear')for(const k of['events','notices'])S[k]=S[k].filter(x=>!x.sample);
+ else{const l=S[o.k],i=l.findIndex(x=>x.id===o.id);if(!o.v){if(i>=0)l.splice(i,1)}else if(i>=0)l[i]=o.v;else l.push(o.v)}}};
+const push=o=>{ops.push(o);keep();build();draw()};
+const on=(e,d)=>e.tbd?false:e.weekly?d>=e.date&&(!e.until||d<=e.until)&&pd(d).getDay()===pd(e.date).getDay()&&!(e.skip||[]).includes(d):d>=e.date&&d<=(e.end||e.date);
+const dayEv=d=>S.events.filter(e=>on(e,d)).sort((a,b)=>(a.time||'').localeCompare(b.time||''));
+const range=(a,b)=>{const r=[],seen=new Set();for(let d=a;d<=b;d=add(d,1))for(const e of dayEv(d)){if(!e.weekly){if(seen.has(e.id))continue;seen.add(e.id)}r.push({e,d})}return r};
+const evRow=({e,d})=>{const x=pd(d);return `<li class="ev ${cat(e.cat)}"><div class="dt">${x.getMonth()+1}월<strong>${x.getDate()}</strong>${WD[x.getDay()]}요일</div><div><span class="tag">${CAT[cat(e.cat)]}${e.weekly?', 매주':''}</span><h3>${esc(e.title)}</h3><p class="mu">${esc([when(e),e.place].filter(Boolean).join(' | '))}</p>${e.memo?`<p class="pre">${esc(e.memo)}</p>`:''}${edit?`<button data-a="ev" data-id="${esc(e.id)}" data-d="${d}">수정</button>`:''}</div></li>`};
+const mn=e=>+e.date.slice(5,7)+'월 중';
+const tbdRow=e=>`<li class="ev ${cat(e.cat)}"><div class="dt"><strong>${+e.date.slice(5,7)}월</strong>중</div><div><span class="tag">${CAT[cat(e.cat)]}</span><h3>${esc(e.title)}</h3>${e.place?`<p class="mu">${esc(e.place)}</p>`:''}${e.memo?`<p class="pre">${esc(e.memo)}</p>`:''}${edit?`<button data-a="ev" data-id="${esc(e.id)}">날짜 정하기</button>`:''}</div></li>`;
+const link=(u,t)=>/^https:\/\//.test(u||'')?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:'';
+// 엘림(출애굽기 15:27)의 샘과 종려나무
+const frond=(a,L,c)=>{const q=(t,k)=>[2*(1-t)*t*L*.5+t*t*L,-2*(1-t)*t*L*.42+t*t*L*.3+k],n=13;let p='M0 0';
+ for(let i=1;i<=n;i++)p+='L'+q(i/n,0).map(v=>v.toFixed(1));for(let i=n-1;i>0;i--){const t=i/n,h=Math.sin(Math.PI*Math.min(1,t*.85+.12))*L*.26;p+='L'+q(t-.05,h).map(v=>v.toFixed(1))+'L'+q(t-.03,h*.25).map(v=>v.toFixed(1))}
+ return `<path d="${p}Z" transform="${a}" fill="${c}"/>`};
+const palm=(x,y,h,b,far)=>{const w=h*.045,X=x+b,Y=y-h,L=h*.5,g=far?'var(--p3)':'var(--p1)',l=far?g:'var(--p2)',m=x+b*.15,k=y-h*.55;
+ return `<path d="M${x-w} ${y}Q${m-w*.7} ${k} ${X-w*.4} ${Y}H${X+w*.4}Q${m+w*.9} ${k} ${x+w} ${y}Z" fill="${far?g:'var(--t1)'}"/>${far?'':`<path d="M${x-w} ${y}Q${m-w*.7} ${k} ${X-w*.4} ${Y}H${X}Q${m} ${k} ${x-w*.2} ${y}Z" fill="var(--t2)"/>`}<g transform="translate(${X} ${Y})">${[['rotate(38)',.8,g],['scale(-1 1) rotate(38)',.8,g],['rotate(-52)',.85,g],['scale(-1 1) rotate(-52)',.85,g],['rotate(8)',1,l],['scale(-1 1) rotate(8)',1,l],['rotate(-24)',.98,l],['scale(-1 1) rotate(-24)',.98,l]].map(([a,s,c])=>frond(a,L*s,c)).join('')}</g>`};
+const ART=`<svg viewBox="0 0 1440 560" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><defs><linearGradient id="sk" x2="0" y2="1"><stop stop-color="var(--k1)"/><stop offset=".55" stop-color="var(--k2)"/><stop offset="1" stop-color="var(--k3)"/></linearGradient><linearGradient id="wt" x2="0" y2="1"><stop stop-color="var(--w1)"/><stop offset="1" stop-color="var(--w2)"/></linearGradient></defs>
+<path d="M0-400H1440V560H0Z" fill="var(--k1)"/><path d="M0 0H1440V400H0Z" fill="url(#sk)"/><circle cx="1130" cy="262" r="118" fill="var(--orb)" opacity=".35"/><circle cx="1130" cy="262" r="76" fill="var(--orb)"/>
+<path d="M0 350Q240 270 520 330T980 318T1440 300V560H0Z" fill="var(--d1)"/>${palm(700,352,78,8,1)}${palm(742,354,58,-6,1)}${palm(905,346,66,6,1)}
+<path d="M0 392Q300 318 640 372T1440 346V560H0Z" fill="var(--d2)"/>
+<path d="M430 452Q620 396 980 398T1440 410V560H380Q360 486 430 452Z" fill="url(#wt)"/><g stroke="var(--orb)" stroke-width="5" stroke-linecap="round" opacity=".7"><path d="M1070 416h120M1092 432h82M1050 450h150M1100 468h60M760 440h70M640 466h90M880 476h54"/></g>
+<path d="M0 420Q240 392 420 446T660 560H0Z" fill="var(--d3)"/><path d="M1150 560Q1200 446 1440 418V560Z" fill="var(--d3)"/>
+${palm(1290,476,300,-46)}${palm(1372,462,226,34)}${palm(1232,500,168,-30)}
+<g fill="var(--p2)">${[[1215,502],[1322,478],[1400,462],[396,462],[330,438]].map(([x,y])=>`<path d="M${x-26} ${y}Q${x-22} ${y-22} ${x-34} ${y-34}Q${x-8} ${y-24} ${x-7} ${y-6}Q${x-4} ${y-34} ${x+4} ${y-50}Q${x+12} ${y-26} ${x+7} ${y-6}Q${x+14} ${y-26} ${x+36} ${y-32}Q${x+20} ${y-16} ${x+24} ${y}Z"/>`).join('')}</g></svg>`;
+const draw=()=>{
+ const T=ds(new Date()),m=pd(mon),y=m.getFullYear(),mo=m.getMonth(),last=ds(new Date(y,mo+1,0)),start=add(mon,-m.getDay());
+ let cells='';for(let i=0,d=start;i<42&&(i%7||d<=last);i++,d=add(d,1)){
+  if(d<mon||d>last){cells+='<span class="day"></span>';continue}
+  const l=dayEv(d);cells+=`<button class="day${d===T?' today':''}${d===sel?' on':''}" data-a="day" data-d="${d}" aria-label="${md(d)}, 일정 ${l.length}개"><i class="${i%7?'':'sun'}">${+d.slice(8)}</i><span class="dots">${l.slice(0,3).map(e=>`<span class="chip ${cat(e.cat)}">${esc(e.title)}</span>`).join('')}</span>${l.length>3?`<small>+${l.length-3}</small>`:''}</button>`}
+ const up=sel?dayEv(sel).map(e=>({e,d:sel})):(l=>l.length?l:range(T,add(T,365)))(range(T,add(T,90))),shown=sel||more?up:up.slice(0,5);
+ const tb=S.events.filter(e=>e.tbd&&(edit||e.date>=T.slice(0,8)+'01')).sort((a,b)=>a.date.localeCompare(b.date));
+ const ns=[...S.notices].sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||(b.date||'').localeCompare(a.date||''));
+ const smp=[...S.events,...S.notices].some(x=>x.sample),s=S.site;
+ app.innerHTML=`<header>${ART}<div class="wrap"><div class="hi"><h1>${esc(s.name)}</h1><p>${esc(s.intro)}</p><div class="row">${link(s.insta,'인스타그램')}${link(s.chat,'오픈채팅')}${art?`<button data-a="edit">${edit?'수정 마치기':'수정하기'}</button>`:''}${edit?'<button data-a="site">이름·소개 바꾸기</button>':''}</div></div></div></header>
+<main class="wrap">${smp?`<div class="sample row sp"><span>지금 보이는 일정과 공지에는 예시가 들어 있어요.</span>${edit?'<button data-a="clear">예시 모두 지우기</button>':''}</div>`:''}<div class="cols"><section><div class="row sp"><h2>${y}년 ${mo+1}월</h2><div class="row"><button class="ic" data-a="prev" aria-label="이전 달">‹</button><button data-a="now">오늘</button><button class="ic" data-a="next" aria-label="다음 달">›</button></div></div><div class="grid">${[...WD].map((w,i)=>`<b class="${i?'':'sun'}">${w}</b>`).join('')}${cells}</div></section>
+<section><div class="row sp"><h2>${sel?md(sel):'다가오는 일정'}</h2>${sel?'<button data-a="all">전체 보기</button>':''}</div>${edit?`<p style="margin-top:12px"><button class="go" data-a="ev">${sel?'이 날에 일정 추가':'일정 추가'}</button></p>`:''}<ul>${shown.map(evRow).join('')||'<li class="ev" style="display:block">등록된 일정이 없어요.</li>'}</ul><div class="row">${!sel&&up.length>5?`<button data-a="more">${more?'접기':'더 보기'}</button>`:''}<button data-a="cw">7일 일정 복사</button><button data-a="cm">${mo+1}월 일정 복사</button></div><p class="mu" style="margin-top:8px">복사해서 단톡방에 바로 붙여 넣을 수 있어요.</p></section></div>${tb.length?`<h2 style="margin-top:36px">날짜 미정 일정</h2><ul class="tb">${tb.map(tbdRow).join('')}</ul>`:''}</main>
+<section class="news"><div class="wrap"><div class="row sp" style="margin-bottom:16px"><h2>공지</h2>${edit?'<button class="go" data-a="nt">공지 추가</button>':''}</div><div class="ns">${ns.map(n=>`<article class="nt"><h3>${esc(n.title)}</h3><p class="mu">${n.pin?'고정, ':''}${n.date?md(n.date):''}</p><p class="pre">${esc(n.body)}</p>${edit?`<button data-a="nt" data-id="${esc(n.id)}">수정</button>`:''}</article>`).join('')||'<p>아직 공지가 없어요.</p>'}</div></div></section>
+<footer><div class="wrap"><h3>${esc(s.name)}</h3><p class="pre">${esc(s.place)}</p><p style="margin-top:14px"><button data-a="admin">${art?'관리자 로그아웃':'관리자'}</button></p></div></footer>
+${art&&(ops.length||edit)?`<div id="bar"><div class="wrap row sp"><span>${busy?'올리는 중…':ops.length?`아직 올리지 않은 변경 ${ops.length}개`:'수정 중이에요. 바꾼 내용은 [올리기]를 눌러야 보여요.'}</span>${ops.length?`<div class="row"><button data-a="undo" ${busy?'disabled':''}>되돌리기</button><button class="go" data-a="pub" ${busy?'disabled':''}>올리기</button></div>`:''}</div></div>`:''}`;
+};
+const root=document.body,dlg=document.createElement('dialog'),msg=document.createElement('div');msg.id='msg';msg.hidden=true;msg.setAttribute('role','status');root.append(dlg,msg);
+let mt;const say=t=>{msg.textContent=t;msg.hidden=false;clearTimeout(mt);mt=setTimeout(()=>msg.hidden=true,5000)};
+const f=(id,l,v,t='text',x='')=>`<label for="${id}">${l}<input id="${id}" name="${id}" type="${t}" value="${esc(v)}" ${x}></label>`;
+const ta=(id,l,v)=>`<label for="${id}">${l}<textarea id="${id}" name="${id}">${esc(v)}</textarea></label>`;
+const ck=(id,l,v)=>`<label class="ck" for="${id}"><input id="${id}" name="${id}" type="checkbox" ${v?'checked':''}>${l}</label>`;
+const vals=()=>Object.fromEntries([...dlg.querySelectorAll('[name]')].map(e=>[e.name,e.type==='checkbox'?e.checked:e.value.trim()]));
+const NOTE='<p class="mu">링크를 가진 사람은 모두 볼 수 있으니 전화번호 같은 개인정보는 적지 마세요.</p>';
+const show=(kind,id,d,fill)=>{
+ let h='',e;
+ if(kind==='ev'){e=S.events.find(x=>x.id===id);const v=e||{cat:'meet',date:d||ds(new Date())};
+  h=`<h2>${e?'일정 수정':'일정 추가'}</h2><form>${f('title','제목',v.title,'text','required maxlength="60"')}<label for="cat">종류<select id="cat" name="cat">${Object.entries(CAT).map(([k,n])=>`<option value="${k}" ${v.cat===k?'selected':''}>${n}</option>`).join('')}</select></label><div class="two">${f('date','날짜',v.date,'date','required')}<div id="wEnd">${f('end','끝나는 날 (여러 날일 때)',v.end,'date')}</div><div id="wUntil">${f('until','반복 마지막 날 (선택)',v.until,'date')}</div></div>${ck('tbd','날짜 미정 (달만 정해졌을 때)',v.tbd)}${ck('weekly','매주 반복',v.weekly)}<div class="two">${f('time','시작 시간',v.time,'time')}${f('time2','끝 시간',v.time2,'time')}</div>${f('place','장소',v.place)}${ta('memo','메모',v.memo)}${NOTE}`;
+  if(e?.weekly&&d)h+=`<button type="button" data-a="skip">${md(d)} 하루만 빼기</button>`}
+ if(kind==='nt'){e=S.notices.find(x=>x.id===id);const v=e||{date:ds(new Date())};h=`<h2>${e?'공지 수정':'공지 추가'}</h2><form>${f('title','제목',v.title,'text','required maxlength="80"')}${ta('body','내용',v.body)}${f('date','날짜',v.date,'date','required')}${ck('pin','맨 앞에 고정',v.pin)}${NOTE}`}
+ if(kind==='login')h=`<h2>관리자 로그인</h2><form><p>GitHub에서 만든 인증키를 넣으세요. 이 기기에만 저장돼요. 여럿이 쓰는 컴퓨터에서는 쓰지 마세요.</p>${f('token','인증키',fill?.token||'','password','required autocomplete="off" placeholder="github_pat_..."')}`;
+ if(kind==='site'){const v=S.site;h=`<h2>이름·소개 바꾸기</h2><form>${f('name','청년부 이름',v.name,'text','required maxlength="30"')}${ta('intro','소개',v.intro)}${ta('place','교회 이름과 주소',v.place)}${f('insta','인스타그램 주소',v.insta,'url','placeholder="https://" pattern="https://.*"')}${f('chat','오픈채팅 주소',v.chat,'url','placeholder="https://" pattern="https://.*"')}${NOTE}`}
+ dlg.innerHTML=h+`<div class="row sp">${e?'<button type="button" class="del" data-a="del">삭제</button>':'<span></span>'}<div class="row"><button type="button" data-a="close">취소</button><button class="go">확인</button></div></div></form>`;
+ if(fill)for(const[k,v]of Object.entries(fill)){const x=$(k);if(x)x.type==='checkbox'?x.checked=v:x.value=v}
+ const w=$('weekly');if(w){const t=()=>{$('wEnd').hidden=w.checked;$('wUntil').hidden=!w.checked};w.onchange=t;t()}
+ open={kind,id,d};if(!dlg.open)dlg.showModal()};
+dlg.addEventListener('close',()=>open=null);
+dlg.addEventListener('submit',ev=>{ev.preventDefault();if(!open)return;const v=vals(),{kind,id}=open;
+ if(kind==='login'){login(v.token);return}
+ if(kind==='ev'){if(v.tbd){v.weekly=false;v.end=''}if(v.weekly)v.end='';else v.until='';
+  const bad=v.end&&v.end<v.date||v.until&&v.until<v.date?'끝나는 날이 시작 날짜보다 빨라요.':v.time2&&!v.time?'시작 시간도 적어 주세요.':v.time2&&!v.end&&v.time2<v.time?'끝 시간이 시작 시간보다 빨라요.':'';
+  if(bad){const x=$('err')||document.createElement('p');x.id='err';x.className='sun';x.setAttribute('role','alert');x.textContent=bad;ev.target.lastElementChild.before(x);return}
+  const o=S.events.find(x=>x.id===id);v.skip=o?.skip||[];v.id=id||uid();dlg.close();mon=v.date.slice(0,8)+'01';sel=v.date;if(v.tbd||o?.weekly&&v.weekly)sel='';push({k:'events',id:v.id,v})}
+ else if(kind==='nt'){v.id=id||uid();dlg.close();push({k:'notices',id:v.id,v})}
+ else{dlg.close();push({k:'site',v})}});
+const copy=async(a,b,t,tb=[])=>{const txt=`[${S.site.name}] ${t}\n\n`+([...range(a,b).map(({e,d})=>`▪ ${md(d)} ${e.title}\n   ${[when(e),e.place].filter(Boolean).join(' | ')}`.trimEnd()),...tb.map(e=>`▪ ${mn(e)} ${e.title} (날짜 미정)`)].join('\n')||'일정이 없어요.');
+ try{await navigator.clipboard.writeText(txt);say('복사했어요. 단톡방에 붙여 넣으세요.')}catch{dlg.innerHTML='<h2>아래 내용을 복사하세요</h2><form><textarea id="cp" readonly rows="10"></textarea><button type="button" data-a="close">닫기</button></form>';$('cp').value=txt;dlg.showModal();$('cp').select()}};
+// GitHub 저장소의 data.json이 원본이다. 저장소 이름은 주소에서 알아낸다.
+const owner=location.hostname.split('.')[0],repo=location.pathname.split('/')[1]||location.hostname;
+const TK='youth-token',ROOT=`https://api.github.com/repos/${owner}/${repo}`,API=ROOT+'/contents/data.json';
+const token=()=>{try{return localStorage.getItem(TK)||''}catch{return''}};
+const api=async(url,key,o={})=>{const q=await fetch(url,{...o,cache:'no-store',headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+key}});if(!q.ok)throw{status:q.status};return q.json()};
+const dec=s=>JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0))));
+const enc=o=>{let s='';for(const c of new TextEncoder().encode(JSON.stringify(o,null,1)+'\n'))s+=String.fromCharCode(c);return btoa(s)};
+const login=async key=>{try{const j=await api(API,key);const r=await api(ROOT,key);if(!r.permissions?.push)throw{status:403};try{localStorage.setItem(TK,key)}catch{}base=dec(j.content);art=edit=true;dlg.close();build();draw();say('로그인했어요. 이제 수정할 수 있어요.')}
+ catch(e){say(e?.status?'인증키가 맞지 않거나 수정 권한이 없어요.':'연결하지 못했어요. 인터넷을 확인해 주세요.')}};
+const pub=async()=>{if(busy||!ops.length)return;busy=true;draw();
+ try{const j=await api(API,token());base=dec(j.content);build();const id=uid(),next={...S,save:id};keep(id);
+  await api(API,token(),{method:'PUT',body:JSON.stringify({message:'일정·공지 수정',content:enc(next),sha:j.sha})});
+  base=next;ops=[];keep();build();say('올렸어요. 1~2분 뒤 모두에게 보여요.')}
+ catch(e){keep();const c=e?.status;say(c===409?'다른 사람이 동시에 올렸어요. [올리기]를 다시 눌러 주세요.':c===401||c===403||c===404?'인증키가 만료됐거나 수정 권한이 없어요. 아래 관리자에서 다시 로그인해 주세요.':'올리지 못했어요. 바꾼 내용은 남아 있으니 다시 눌러 주세요.')}
+ busy=false;draw()};
+const ACT={
+ day:b=>sel=sel===b.dataset.d?'':b.dataset.d,all:()=>sel='',more:()=>more=!more,
+ prev:()=>{const d=pd(mon);d.setMonth(d.getMonth()-1);mon=ds(d);sel=''},next:()=>{const d=pd(mon);d.setMonth(d.getMonth()+1);mon=ds(d);sel=''},
+ now:()=>{mon=ds(new Date()).slice(0,8)+'01';sel=''},edit:()=>edit=!edit,undo:()=>{ops.pop();keep();build()}};
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,T=ds(new Date());
+ if(busy&&!['day','prev','next','now','all','more'].includes(a))return;
+ if(ACT[a]){ACT[a](b);draw();(b.dataset.d?app.querySelector(`[data-a="${a}"][data-d="${b.dataset.d}"]`):app.querySelector(`[data-a="${a}"]`))?.focus({preventScroll:true})}
+ else if(a==='ev')show('ev',b.dataset.id,b.dataset.d||sel);
+ else if(a==='nt'||a==='site')show(a,b.dataset.id);
+ else if(a==='close')dlg.close();
+ else if(a==='del'){const o=open;dlg.close();push({k:o.kind==='ev'?'events':'notices',id:o.id,v:null});say('지웠어요. [되돌리기]로 되살릴 수 있어요.')}
+ else if(a==='skip'){const o=open,e=S.events.find(x=>x.id===o.id);dlg.close();push({k:'events',id:e.id,v:{...e,skip:[...(e.skip||[]),o.d]}})}
+ else if(a==='clear')push({k:'clear'});
+ else if(a==='pub')pub();
+ else if(a==='admin'){if(art){try{localStorage.removeItem(TK)}catch{}art=null;edit=false;draw();say('로그아웃했어요.')}else show('login')}
+ else if(a==='cw')copy(T,add(T,6),'앞으로 7일 일정');
+ else if(a==='cm'){const d=pd(mon);copy(mon,ds(new Date(d.getFullYear(),d.getMonth()+1,0)),`${d.getMonth()+1}월 일정`,S.events.filter(e=>e.tbd&&e.date.slice(0,7)===mon.slice(0,7)))}});
+const start=async()=>{const k=token();
+ if(k)try{base=dec((await api(API,k)).content);art=true}catch{}
+ if(!base)base=await(await fetch('data.json?t='+Date.now(),{cache:'no-store'})).json();
+ restore();build();document.title=S.site.name;draw()};
+start().catch(()=>{app.innerHTML='<p style="padding:40px 20px">일정을 불러오지 못했어요. 새로고침해 주세요.</p>'});
+}
+</script></body></html>
